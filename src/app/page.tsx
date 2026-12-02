@@ -92,13 +92,14 @@ export default function Home() {
 
             <div>
               <h2 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-                Projects coming soon.
+                Coffee Shop Management System
               </h2>
 
               <p className="mt-5 max-w-2xl text-lg leading-8 text-neutral-400">
-                I&apos;m currently building a collection of full-stack and AI
-                engineering projects. Detailed case studies, demonstrations and
-                source code will be added here.
+                Problem: I was spending over £1,000/year on rota and staff management software. Hospitality is a business in which margins are very tight and so keeping expenses to a minimum is essential.
+              </p>
+              <p className="mt-5 max-w-2xl text-lg leading-8 text-neutral-400">
+                Solution: I decided to build a simple rota system that allows staff to login, view their upcoming shifts, clock in and out of shifts as well as make holiday requests. Not reinventing the wheel, but these were the only essential pieces of functionality I was using.
               </p>
             </div>
           </div>
