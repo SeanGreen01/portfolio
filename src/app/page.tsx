@@ -96,10 +96,10 @@ export default function Home() {
               </h2>
 
               <p className="mt-5 max-w-2xl text-lg leading-8 text-neutral-400">
-                Problem: I was spending over £1,000/year on rota and staff management software. Hospitality is a business in which margins are very tight and so keeping expenses to a minimum is essential.
+                <b>Problem:</b> I was spending over £1,000/year on rota and staff management software. Hospitality is a business in which margins are very tight and so keeping expenses to a minimum is essential.
               </p>
               <p className="mt-5 max-w-2xl text-lg leading-8 text-neutral-400">
-                Solution: I decided to build a simple rota system that allows staff to login, view their upcoming shifts, clock in and out of shifts as well as make holiday requests. Not reinventing the wheel, but these were the only essential pieces of functionality I was using.
+                <b>Solution:</b> I decided to build a simple rota system that allows staff to login, view their upcoming shifts, clock in and out of shifts as well as make holiday requests. Not reinventing the wheel, but these were the only essential pieces of functionality I was using.
               </p>
             </div>
           </div>
