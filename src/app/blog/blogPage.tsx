@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import ContactEmail from "../contact-email";
+
 
 export const metadata: Metadata = {
   title: "SG Dashboard (Kaizen) Privacy Policy | Sean Green",
